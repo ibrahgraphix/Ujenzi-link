@@ -100,6 +100,9 @@ const RouteEffects: React.FC = () => {
 
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: 'smooth' });
+  }, [location.pathname]);
+
+  useEffect(() => {
     trackPageVisit(location.pathname + location.search);
   }, [location.pathname, location.search]);
 
