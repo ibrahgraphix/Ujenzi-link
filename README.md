@@ -372,7 +372,7 @@ Configure:
 
 ```env
 VITE_API_BASE_URL=http://localhost:3001
-VITE_IMAGEKIT_URL_ENDPOINT=(https://ik.imagekit.io/ujenzilink123)
+VITE_IMAGEKIT_URL_ENDPOINT=https://ik.imagekit.io/ujenzilink123
 ```
 
 Start the frontend:
