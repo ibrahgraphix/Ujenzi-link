@@ -430,7 +430,7 @@ The project demonstrates several important software engineering concepts:
 
 **Ibrahim Suphian Shelukindo**
 
-Full-Stack Developer | Founder & CEO, Tanzania Apps Solutions
+Full-Stack Developer 
 
 - GitHub: [@ibrahgraphix](https://github.com/ibrahgraphix)
 - LinkedIn: [Your LinkedIn Profile]([https://www.linkedin.com/](https://www.linkedin.com/in/ibrahim-shelukindo-a8a496225/))
