@@ -8,7 +8,7 @@ The platform aims to make the construction industry more accessible by bringing 
 
 ## Live Demo
 
-**Website:** [https://ujenzi-link.com/](#)
+**Website:** [https://ujenzi-link.com/](https://ujenzi-link.com/)
 
 **GitHub Repository:** [Ujenzi Link](https://github.com/ibrahgraphix/Ujenzi-link)
 
